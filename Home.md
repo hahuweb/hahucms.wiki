@@ -10,7 +10,7 @@ Welcome to the hahucms wiki!
 * Create admin account done.
 
 ## Create page
-* Click add new page.
+* Go to pages, Click add new page.
 * Enter page name and click add.
 If you are having errors when creating page, check that you have granted your PHP file access to write information to the hard drive.
 
